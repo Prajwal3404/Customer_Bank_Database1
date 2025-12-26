@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Payment Database</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💳 Customer Payment Database</h1>
+            <p class="subtitle">Store and retrieve customer payment details instantly</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Add Customer Section -->
+            <section class="card add-customer-section">
+                <h2>➕ Add New Customer</h2>
+                <form id="customerForm">
+                    <div class="form-group">
+                        <label for="customerName">Customer Name *</label>
+                        <input type="text" id="customerName" required placeholder="Enter customer name">
+                    </div>
+                    <div class="form-group">
+                        <label for="accountNumber">Account Number *</label>
+                        <input type="text" id="accountNumber" required placeholder="Enter account number">
+                    </div>
+                    <div class="form-group">
+                        <label for="ifscCode">IFSC Code *</label>
+                        <input type="text" id="ifscCode" required placeholder="Enter IFSC code" style="text-transform: uppercase;">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Save Customer</button>
+                </form>
+                <div id="message" class="message"></div>
+            </section>
+
+            <!-- Search Section -->
+            <section class="card search-section">
+                <h2>🔍 Search Customer</h2>
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search by name, account number, or IFSC code...">
+                    <button id="searchBtn" class="btn btn-search">Search</button>
+                    <button id="clearBtn" class="btn btn-secondary">Clear</button>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section class="card results-section">
+                <h2>📋 Results</h2>
+                <div id="resultsContainer">
+                    <p class="placeholder-text">Search for a customer to see their details here...</p>
+                </div>
+            </section>
+
+            <!-- All Customers Section -->
+            <section class="card all-customers-section">
+                <h2>👥 All Customers</h2>
+                <button id="showAllBtn" class="btn btn-secondary">Show All Customers</button>
+                <div id="allCustomersContainer"></div>
+            </section>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
